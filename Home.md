@@ -1,2 +1,1 @@
-Welcome to the Backbone.VirtualCollection wiki!
-
+＼(｀0´)／ ZOMG, there's nothing here. Check the [README](https://github.com/p3drosola/Backbone.VirtualCollection/blob/master/README.md) or the links on the right.
