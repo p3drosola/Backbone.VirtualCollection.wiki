@@ -1,11 +1,15 @@
-## 0.6.0 Use browserify
+## 0.6.0
  
 New build system with browserify. Places "standalone" versions in dist/ for script tag inclusion.
 Removes support for component, bower, & ender package managers. Use npm, everyone.
 
-## 0.5.3 Fix 'add' event is triggered twice under certain conditions (via @dremora)
-## 0.5.2 Proxy change:attribute events (via @istrobes, @jvanaert)
-## 0.5.1 Ignore change events with malformed arguments
+## 0.5.3 
+
+Fix 'add' event is triggered twice under certain conditions (via @dremora)
+## 0.5.2 
+Proxy change:attribute events (via @istrobes, @jvanaert)
+## 0.5.1 
+Ignore change events with malformed arguments
 ## 0.5.0
 
   - VirtualCollection extends Backbone.Collection
