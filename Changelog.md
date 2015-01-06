@@ -13,12 +13,15 @@ Ignore change events with malformed arguments
 
 ## 0.5.0
 
-  - VirtualCollection extends Backbone.Collection
-  - .models() is now .models array instead
-  - faster .get()
-  - faster ._onAdd()
-  - faster nested collections
-  - smarter sorting (thanks @disruptek)
+VirtualCollection 0.5 is a complete re-write of VirtualCollection that brings a lot of improvements.
+
+VirtualCollection now extends Backbone.Collection, more efficient data structures, more intelligent sort handling (special thanks to @disruptek), better performance for nested virtual collections, more extensive test coverage.
+
+All that in half the lines of code!
+
+Every effort has been made to maintain compatibility with v0.4, and in most cases it'll be a drop-in replacement. However, there are a few changes that have been made.
+
+In particular, `.models()` is now the `.models` array instead
 
 ## 0.4.15 
 Added virtual_collection.model (via @fcsonline)
