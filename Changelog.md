@@ -21,7 +21,7 @@ All that in half the lines of code!
 
 Every effort has been made to maintain compatibility with v0.4, and in most cases it'll be a drop-in replacement. However, there are a few changes that have been made.
 
-In particular, `.models()` is now the `.models` array instead
+In particular, `.models()` is now the `.models` array instead. We no longer attach to the Backbone namespace (Backbone.VirtualCollection -> VirtualCollection)
 
 ## 0.4.15 
 Added virtual_collection.model (via @fcsonline)
