@@ -1,5 +1,6 @@
 ## 0.6.2
 Replace browserify with better UMD wrapper (via @jacobbuck)
+
 Proxy sync, request & error events from parent collection (via @morantron)
 
 ## 0.6.1
