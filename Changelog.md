@@ -8,6 +8,7 @@ Prevent events from being triggered twice (via @omer)
 
 ## 0.6.0
 New build system with browserify. Places "standalone" versions in dist/ for script tag inclusion.
+
 Removes support for component, bower, & ender package managers. Use npm, everyone.
 
 ## 0.5.3 
