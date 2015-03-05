@@ -1,3 +1,10 @@
+### 0.6.3
+Rename the global namespace Backbone.virtual-collection -> Backbone.VirtualCollection
+
+Use _.keys instead of Object.keys (fixes #60)
+
+Use _.invoke instead of calling inside a for-in loop (fixes #60)
+
 ## 0.6.2
 Replace browserify with better UMD wrapper (via @jacobbuck)
 
