@@ -1,8 +1,7 @@
 Contribution management process for project admins looks something like this:
 
 - discuss/edit/merge PR's
-- gulp test
-- gulp build-all
+- gulp
 - npm version patch
 - git push && git push --tags
 - npm publish
