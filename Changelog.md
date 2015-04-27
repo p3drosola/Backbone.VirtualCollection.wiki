@@ -1,3 +1,7 @@
+### 0.6.5
+
+Fix issue with changing id attributes (via @andresguton)
+
 ### 0.6.3
 Rename the global namespace Backbone.virtual-collection -> Backbone.VirtualCollection
 
