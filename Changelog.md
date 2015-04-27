@@ -2,6 +2,12 @@
 
 Fix issue with changing id attributes (via @andresguton)
 
+### 0.6.4
+
+Fix reset event signature. 
+
+Backbone 1.2.0 compatibility
+
 ### 0.6.3
 Rename the global namespace Backbone.virtual-collection -> Backbone.VirtualCollection
 
