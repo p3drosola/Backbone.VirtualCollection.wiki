@@ -1,3 +1,7 @@
+### 0.6.6
+
+Fix bug introduced in 0.6.5, causing models to be erroneously added to the index.
+
 ### 0.6.5
 
 Fix issue with changing id attributes (via @andresguton)
