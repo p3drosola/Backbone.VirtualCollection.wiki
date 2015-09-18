@@ -1,3 +1,7 @@
+### 0.6.7
+
+Added the url collection method to the proxied methods list (via @mllocs)
+
 ### 0.6.6
 
 Fix bug introduced in 0.6.5, causing models to be erroneously added to the index.
