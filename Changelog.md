@@ -1,3 +1,7 @@
+### 0.6.8 
+
+Fixed not setting the model property on the virtual collection from the parent collection (via @mllocs)
+
 ### 0.6.7
 
 Added the url collection method to the proxied methods list (via @mllocs)
