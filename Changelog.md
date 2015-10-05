@@ -1,3 +1,7 @@
+### 0.6.9
+
+Added license parameter to package.json
+
 ### 0.6.8 
 
 Fixed not setting the model property on the virtual collection from the parent collection (via @mllocs)
