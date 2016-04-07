@@ -1,3 +1,7 @@
+### 0.6.10 
+
+Propagate `update` event via @alex-pex
+
 ### 0.6.9
 
 Added license parameter to package.json
