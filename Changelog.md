@@ -1,3 +1,7 @@
+### 0.6.12
+
+Use proper changes object when proxying the update event via @RealAdamSinger
+
 ### 0.6.11 
 
 Propagate `filter` event via @alex-pex
