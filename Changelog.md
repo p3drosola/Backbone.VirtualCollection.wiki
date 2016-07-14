@@ -1,3 +1,7 @@
+### 0.6.13
+fix for change:[attributeName] event at model attribute changes via @gregorybarale 
+removed gulp
+
 ### 0.6.12
 
 Use proper changes object when proxying the update event via @RealAdamSinger
