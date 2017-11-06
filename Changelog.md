@@ -1,3 +1,9 @@
+### 0.6.15
+Support for lodash 4 as `thisArg` params support had been dropped via @DenisHomich
+
+### 0.6.14
+Support for lodash 4 which removed alias _.contains in favor of _.includes via @DenisHomich
+
 ### 0.6.13
 fix for change:[attributeName] event at model attribute changes via @gregorybarale 
 removed gulp
