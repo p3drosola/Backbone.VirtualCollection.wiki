@@ -1,3 +1,7 @@
+### 0.6.16 
+Trigger sort on add via @reubenrybnik
+https://github.com/p3drosola/Backbone.VirtualCollection/pull/103
+
 ### 0.6.15
 Support for lodash 4 as `thisArg` params support had been dropped via @DenisHomich
 
